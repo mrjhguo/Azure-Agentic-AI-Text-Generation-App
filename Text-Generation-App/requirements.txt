@@ -1,4 +1,11 @@
+# Web UI framework used to build the chat interface
 streamlit
+
+# Loads environment variables (endpoint, api_key) from the .env file
 python-dotenv
+
+# Azure SDK for chat completions (ChatCompletionsClient, message types)
 azure-ai-inference
+
+# OpenAI SDK, used by the simple script that calls the model directly
 openai
